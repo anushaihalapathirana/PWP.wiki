@@ -116,6 +116,7 @@ The HR Core API has multiple main concepts internally to provide its services. A
 An employee also has a role. Roles are job types that each have different privileges and benefits. There can be more than one Employee assigned to a single role. Employees also have a Leave Plan. The leave plan is unique to each employee and it has details about what are the planned leaves for the future months. Employees also have a Timesheet that tracks their working times each day. Timesheet data is used by multiple other services including the Payroll microservice to calculate the monthly salary information.
 
 Figure 2 describes the relationship among entities in the HRCore microservice and Payroll microservice. (Microservices we are focusing on)
+
 ![Figure 2](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/fig2.jpg)
 ---
 
