@@ -72,7 +72,7 @@ The HR Core API is part of the larger HR Management system that offers all funct
 * Performance- Employee performance evaluation system
 * Scheduling - Managing all the shifts and working hours of employees
 
-Figure 1 depicts how these systems will communicate with each other. The direction of the arrow always points from client to service.
+Figure 01 depicts how these systems will communicate with each other. During this project, we will focus on HRCore and Payroll services which are marked in red.
 
 ![Figure 1](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/fig1.jpg)
 
