@@ -74,7 +74,7 @@ The HR Core API is part of the larger HR Management system that offers all funct
 
 Figure 1 depicts how these systems will communicate with each other. The direction of the arrow always points from client to service.
 
-![Figure 1]('')
+![Figure 1](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/fig1.jpg)
 
 We have designed the above system considering the microservices architecture. Each of these services will be a separate microservice. They will communicate with each other using the REST API protocol. The complete system is exposed to the outside via an API Gateway and there are also separate management APIs to perform service discovery and other utility functions inherent to a microservice system. The API Gateway will delegate each request to the relevant API and also return responses to clients.
 
@@ -110,6 +110,12 @@ This section is important because it outlines the concepts that you will later i
 
 :pencil2: *Write your text here and draw the diagram*
 
+
+The HR Core API has multiple main concepts internally to provide its services. All relationships are centered around the Employee. An employee has a profile that contains his basic information. An Employee belongs to a single  Organization. There can be multiple Organizations that correspond to different branches of the business or different locations. There are multiple Employees assigned to a single Organization.
+
+An employee also has a role. Roles are job types that each have different privileges and benefits. There can be more than one Employee assigned to a single role. Employees also have a Leave Plan. The leave plan is unique to each employee and it has details about what are the planned leaves for the future months. Employees also have a Timesheet that tracks their working times each day. Timesheet data is used by multiple other services including the Payroll microservice to calculate the monthly salary information.
+
+![Figure 2](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/fig2.jpg)
 ---
 
 ## API uses
@@ -127,6 +133,21 @@ Describe at least two clients or services that could use your Web API. You must 
 ---
 
 :pencil2: *Write your text here*
+
+1. Web Client
+The web client is the main method to interact with the system. The main functionalities of the system are listed below.
+* Using the web client, employees can view their profiles and edit their information. To implement this feature, the web client internally calls the HRCore microservice, where we can create/retrieve/edit/delete employee details such as personal details, roles, and the department in the organization using different endpoints.
+* Employees can apply leaves through the system and view/add/update/delete their attendance. Web client calls HRCore microservice to view/add/update/delete the leave_plan data in the database.
+* Web client allows viewing the employee list by selecting an organization. Web client calls the HRCore microservice to retrieve data (including their names, departments, and roles) of employees who are associated with the selected organization.
+2. SDK Client
+* The HR management system has exposed some functionalities to 3rd party applications via an SDK. This helps other developers to connect to the system and retrieve the required data. The SDK can be used by other software integrations of the same organization to get Employee details. SDK also allows to crete new data that is related to employee performance and attendance. SDK can be implemented through multiple languages like Java, Python, JavaScript. Internally, the SDK will communicate with the system via the exposed API endpoints. 
+
+3. Payroll Service client.
+* The system has the functionality to view payroll details. For that web client calls the payroll microservice (to get data) and then the payroll service will call the HR core API to get relevant employee data and timesheet data to calculate the payroll.
+
+4. Performance service client.
+* The system provides functionality to conduct employee performance evaluations. These evaluations are available through the web client. Internally it will call the performance microservice to get the relevant data.
+Performance microservice will call HRCore API to get employee data and timesheet data to evaluate the employee performance.
 
 
 
@@ -149,6 +170,42 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 :pencil2: *Write your text here*
+
+Below are 2 different API's that are resembles the functionalities of our API
+
+**1. Cezanne HR**
+
+Cezanne HR is a cloud HR system that covers the complete employee lifecycle from the recruitment process to performance management. They have an [open API](https://api.cezannehr.com/?version=latest&fbclid=IwAR3K65DpJqed525ev5RdADfNR25AvSXZVEFURfTu8O5aA1y6286OKA6K8wQ#intro) that allows the integration of data with other applications. API provides a secure window to access data and reduces cost, time, and third-party integration risks. 
+
+The Cezanne HR API is a REST API that provides CRUD operations for different functionalities.
+
+For that, this system provides several APIs as listed below.
+
+* Employee records API - this includes personal information API, contact details API, skills API, and employment details API. These act as separate APIs and enable all the information of the employee to be retrieved and modified.
+* Absence API - This API enables information retrieval and modifications for the employee absence.
+* Compensation and benefits API - This API use CRUD operations related to employee compensation, bank details, and benefits.
+* Timesheet API - This API enables access and modify employee time records. Helps to track employee shifts.
+* Payroll API - enables data to calculate employee salary including tax, deductions, and basic payment.
+* Training API -  API provides information related to employee development activities data to be retrieved and modified.
+* Onboarding API - enables information related to employee onboarding phase
+
+All of these APIs provide different functionality to create, read, update and delete to interact with the database. These functionalities are mapped to HTTP methods GET, POST, PUT, PATCH, and DELETE. So, this API is can classify as CRUD REST API.
+
+Cezanne HR API has different Clients from different industries, including education, manufacturing, technology, and healthcare. All these clients use Cezanne HR API to manage their HR system. One of the main clients in the education industry is the International schools partnership (ISP) organization. The organization uses Cezanne HR to manage its 7000 employees in 50 schools. 
+
+PRMA is a company in the health care industry that use Cezanne HR API to manage their HR system. 
+
+**2. Personio API**
+
+[Personio](https://developer.personio.de/) is another HR API that allows integration with external clients.
+
+This API provides different APIs to retrieve and modify employee personal data, attendance, and absence data. Also provides APIs related to employee hiring, management, and payroll functionalities.
+
+The API is a CRUD REST API where all the functionality use GET, POST, PUT, PATCH, and DELETE methods.
+
+Prima.it, Buddy healthcare system, SkinVision, and Mentimeter are some of the companies that are used Personio API for their HR system.
+
+
 
 ---
 
