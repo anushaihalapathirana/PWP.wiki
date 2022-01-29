@@ -135,17 +135,22 @@ Describe at least two clients or services that could use your Web API. You must 
 :pencil2: *Write your text here*
 
 1. Web Client
+
 The web client is the main method to interact with the system. The main functionalities of the system are listed below.
+
 * Using the web client, employees can view their profiles and edit their information. To implement this feature, the web client internally calls the HRCore microservice, where we can create/retrieve/edit/delete employee details such as personal details, roles, and the department in the organization using different endpoints.
 * Employees can apply leaves through the system and view/add/update/delete their attendance. Web client calls HRCore microservice to view/add/update/delete the leave_plan data in the database.
 * Web client allows viewing the employee list by selecting an organization. Web client calls the HRCore microservice to retrieve data (including their names, departments, and roles) of employees who are associated with the selected organization.
 2. SDK Client
+
 * The HR management system has exposed some functionalities to 3rd party applications via an SDK. This helps other developers to connect to the system and retrieve the required data. The SDK can be used by other software integrations of the same organization to get Employee details. SDK also allows to crete new data that is related to employee performance and attendance. SDK can be implemented through multiple languages like Java, Python, JavaScript. Internally, the SDK will communicate with the system via the exposed API endpoints. 
 
-3. Payroll Service client.
+3. Payroll Service client
+
 * The system has the functionality to view payroll details. For that web client calls the payroll microservice (to get data) and then the payroll service will call the HR core API to get relevant employee data and timesheet data to calculate the payroll.
 
-4. Performance service client.
+4. Performance service client
+
 * The system provides functionality to conduct employee performance evaluations. These evaluations are available through the web client. Internally it will call the performance microservice to get the relevant data.
 Performance microservice will call HRCore API to get employee data and timesheet data to evaluate the employee performance.
 
