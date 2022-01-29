@@ -198,9 +198,7 @@ For that, this system provides several APIs as listed below.
 
 All of these APIs provide different functionality to create, read, update and delete to interact with the database. These functionalities are mapped to HTTP methods GET, POST, PUT, PATCH, and DELETE. So, this API is can classify as CRUD REST API.
 
-Cezanne HR API has different Clients from different industries, including education, manufacturing, technology, and healthcare. All these clients use Cezanne HR API to manage their HR system. One of the main clients in the education industry is the International schools partnership (ISP) organization. The organization uses Cezanne HR to manage its 7000 employees in 50 schools. 
-
-PRMA is a company in the health care industry that use Cezanne HR API to manage their HR system. 
+Cezanne HR has multiple products they sell to customers such as People Management CORE, Onboarding & Lifecycle, Absence Management, Insights, Time Tracking, Performance Management, etc. All these products are web-based applications that provide UI functionality exposed through the browser. These Web clients also consume the Cezanne API internally to perform the required tasks.
 
 **2. Personio API**
 
@@ -210,7 +208,7 @@ This API provides different APIs to retrieve and modify employee personal data, 
 
 The API is a CRUD REST API where all the functionality use GET, POST, PUT, PATCH, and DELETE methods.
 
-Prima.it, Buddy healthcare system, SkinVision, and Mentimeter are some of the companies that are used Personio API for their HR system.
+Personio also consists of a web client that consumes the API services in order to create the products for customers.
 
 
 
