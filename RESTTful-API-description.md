@@ -62,6 +62,25 @@ A really short version of an overview for the RESTful Web API could be:
 
 :pencil2: *Write your description here*
 
+The HR Core API is part of the larger HR Management system that offers all functionalities required to Human Resource management tasks. The focus of the HR Core API is to provide all the Employee related data through the API. The Employee's personal data as well as organization-related data is Read and Written through the API interface. These details are consumed by every other service in the HR management system as well as the Clients. The access to the employee's data is confidential and only accessible from providing credentials because all of this data is sensitive. The larger HR management system may have several key components. Following is a list of components and their functionality in brief:
+
+* HR core - Handle employee data including personal information, organization, roles, departments, leave plans, and timesheet
+* Payroll - Calculate employee salaries
+* Training - Keep track of internal/external training participated by employees
+* Onboarding- Keep track of new employee onboarding tasks
+* Recruitment - Keep track of potential new employees
+* Performance- Employee performance evaluation system
+* Scheduling - Managing all the shifts and working hours of employees
+
+Figure 1 depicts how these systems will communicate with each other. The direction of the arrow always points from client to service.
+
+![Figure 1]('')
+
+We have designed the above system considering the microservices architecture. Each of these services will be a separate microservice. They will communicate with each other using the REST API protocol. The complete system is exposed to the outside via an API Gateway and there are also separate management APIs to perform service discovery and other utility functions inherent to a microservice system. The API Gateway will delegate each request to the relevant API and also return responses to clients.
+
+In this implementation, we will be mainly focusing on the HRCore API. The Web Client will be also implemented as the API client and the Auxiliary service will be the Payroll service which generates all the salary information by calling the HRCore API to get all the employee details.
+
+
 ---
 
 
