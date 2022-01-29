@@ -220,8 +220,8 @@ Prima.it, Buddy healthcare system, SkinVision, and Mentimeter are some of the co
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Task 1|Sameera Wickramasekara|| 
+|Task 2|Sameera Wickramasekara|| 
+|Task 3|Anusha Ihalapathirana|| 
+|Task 4|Anusha Ihalapathirana|| 
 |||| 
