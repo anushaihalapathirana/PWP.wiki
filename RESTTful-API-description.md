@@ -78,7 +78,9 @@ Figure 01 depicts how these systems will communicate with each other. During thi
 
 We have designed the above system considering the microservices architecture. Each of these services will be a separate microservice. They will communicate with each other using the REST API protocol. The complete system is exposed to the outside via an API Gateway and there are also separate management APIs to perform service discovery and other utility functions inherent to a microservice system. The API Gateway will delegate each request to the relevant API and also return responses to clients.
 
-In this implementation, we will be mainly focusing on the HRCore API. The Web Client will be also implemented as the API client and the Auxiliary service will be the Payroll service which generates all the salary information by calling the HRCore API to get all the employee details.
+In this implementation, we will be mainly focusing on the HRCore API. HRCore contains the APIs for data creation/retrieval/update/delete employee data, roles, leave plans, timesheet(shift) management, department and organization details. 
+
+The Web Client will be also implemented as the API client and the Auxiliary service will be the Payroll service which generates all the salary information by calling the HRCore API to get all the employee details.
 
 
 ---
