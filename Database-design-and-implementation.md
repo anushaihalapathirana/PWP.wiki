@@ -161,6 +161,13 @@ Payroll microservice has a database with only one entity
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
+#### 1. HRCore database schema
+
+![HRCore database schema](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/dbschema.JPG)
+
+#### 2. Payroll database schema
+
+![Payroll database schema](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/payrollschema.JPG)
 ---
 
 ## Database implementation
