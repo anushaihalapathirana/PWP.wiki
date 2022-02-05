@@ -88,10 +88,63 @@ For this module, we are focusing on the HR Core and Payroll microservices, where
 This database consists of 5 entities.
 
 * Employee model – this model is used to store the employee's personal data. Each employee has an organization, a department, and a role. So this model has departmentID, roleID and organizationID as foreign keys
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|employee_id|int|numbers|employee id|unique, not nullable|primary key|
+|first_name|varchar|string|first name of the employee|not nullable||
+|last_name|varchar|string|last name of the employee|not nullable||
+|middle_name|varchar|string|middle name of the employee|nullable||
+|address|varchar|string|address of the employee|not nullable||
+|gender|varchar|string|gender of the employee|not nullable||
+|date_of_birth|datetime|date|birthday of the employee|not nullable||
+|active_emp|numeric|numeric|employee is currently active or resigned|not nullable, default = 1||
+|suffix_title|varchar|Mr, Mrs, Miss, Dr|title of the employee|not nullable||
+|marritial_status|varchar|married, single, divorced, widowed, not available|employee marritial status|not nullable||
+|mobile_no|varchar|string|employee mobile number|not nullable||
+|basic_salary|int|number|basic salary of the employee|not nullable||
+|account_no|varchar|string|employee's bank account number|not nullable||
+|organization_id|int|numbers|id of the organization that employee belongs to|not nullable|foreign key|
+|department_id|int|numbers|id of the department that employee belongs to|not nullable|foreign key|
+|role_id|int|numbers|role id that employee related to|not nullable|foreign key|
+
+
 * Organization model – all the data related to the organization are in this model, including organization id, organization name, and the location
+
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|organization_id|int|numbers|id of the organization|unique, not nullable|primary key|
+|name|varchar|string|name of the organization|not nullable||
+|location|varchar|string|location of the organization|not nullable||
+
+
 * Department model – this model is used to store department data. department id, Department name, and the optional field, description
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|department_id|int|numbers|id of the department|unique, not nullable|primary key|
+|name|varchar|string|name of the department|not nullable||
+|description|varchar|string|description for department|nullable||
+
 * Role model – Roles are the job titles, and this model is used to store the details related to the roles. Role id, role name, role code, and the description as an optional field.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|role_id|int|numbers|id of the role|unique, not nullable|primary key|
+|role_name|varchar|string|name of the role|not nullable||
+|code|varchar|string|code of the role|not nullable||
+|description|varchar|string|description for role|nullable||
+
 * Leave_plan model – all the employee planned leaves are stored in this database model. Employees can have multiple leave plans and one leave plan can relate to only one employee. This model has data fields including leave_plan id, leave type, the reason for the leave (optional), date, and the employee id as a foreign key
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|leave_plan_id|int|numbers|id of the leave plan|unique, not nullable|primary key|
+|type|varchar|medical, Casual, Paternity, Maternity, Sabbatical, unpaid|types of leaves|not nullable||
+|reason|varchar|string|reason for the leave|nullable||
+|leave_date|datetime|date|date employee apply for the leave|not nullable||
+|employee_id|int|numbers|employee id that leave plan is related to|not nullable|foreign key|
 
 2. Payroll database model
 
@@ -99,13 +152,12 @@ Payroll microservice has a database with only one entity
 
 * Payroll model – this model contains the payroll data of employees. All payroll entries should be bound to an employee but there can be employees without payroll entry(for example employee who joined recently). Contains payroll id, date of the payroll process, amount, and the employee id.
 
-
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|payroll_id|int|numbers|id of the payroll|unique, not nullable|primary key|
+|date|datetime|date|payroll calculated date|not nullable||
+|amount|int|number|final calculated salary of the employee|not nullable||
+|employee_id|int|numbers|employee id that payroll is related to|not nullable||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
