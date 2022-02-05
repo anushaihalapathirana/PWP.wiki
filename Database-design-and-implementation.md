@@ -79,6 +79,27 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *The table can have the following structure*
 
+
+HR system contains several microservices and each microservice contains an individual database.
+For this module, we are focusing on the HR Core and Payroll microservices, where we have 2 different databases. One for HR core data and one for Payroll data.
+
+1. HR Core database 
+
+This database consists of 5 entities.
+
+* Employee model – this model is used to store the employee's personal data. Each employee has an organization, a department, and a role. So this model has departmentID, roleID and organizationID as foreign keys
+* Organization model – all the data related to the organization are in this model, including organization id, organization name, and the location
+* Department model – this model is used to store department data. department id, Department name, and the optional field, description
+* Role model – Roles are the job titles, and this model is used to store the details related to the roles. Role id, role name, role code, and the description as an optional field.
+* Leave_plan model – all the employee planned leaves are stored in this database model. Employees can have multiple leave plans and one leave plan can relate to only one employee. This model has data fields including leave_plan id, leave type, the reason for the leave (optional), date, and the employee id as a foreign key
+
+2. Payroll database model
+
+Payroll microservice has a database with only one entity
+
+* Payroll model – this model contains the payroll data of employees. All payroll entries should be bound to an employee but there can be employees without payroll entry(for example employee who joined recently). Contains payroll id, date of the payroll process, amount, and the employee id.
+
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
