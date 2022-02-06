@@ -116,7 +116,7 @@ This database consists of 5 entities.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |organization_id|int|numbers|id of the organization|unique, not nullable|primary key|
-|name|varchar|string|name of the organization|not nullable||
+|name|varchar|string|name of the organization|not nullable, unique||
 |location|varchar|string|location of the organization|not nullable||
 
 
@@ -125,7 +125,7 @@ This database consists of 5 entities.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |department_id|int|numbers|id of the department|unique, not nullable|primary key|
-|name|varchar|string|name of the department|not nullable||
+|name|varchar|string|name of the department|not nullable, unique||
 |description|varchar|string|description for department|nullable||
 
 * Role model – Roles are the job titles, and this model is used to store the details related to the roles. Role id, role name, role code, and the description as an optional field.
@@ -133,8 +133,8 @@ This database consists of 5 entities.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |role_id|int|numbers|id of the role|unique, not nullable|primary key|
-|role_name|varchar|string|name of the role|not nullable||
-|code|varchar|string|code of the role|not nullable||
+|role_name|varchar|string|name of the role|not nullable, unique||
+|code|varchar|string|code of the role|not nullable, unique||
 |description|varchar|string|description for role|nullable||
 
 * Leave_plan model – all the employee planned leaves are stored in this database model. Employees can have multiple leave plans and one leave plan can relate to only one employee. This model has data fields including leave_plan id, leave type, the reason for the leave (optional), date, and the employee id as a foreign key
