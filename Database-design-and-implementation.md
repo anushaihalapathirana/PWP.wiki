@@ -162,7 +162,7 @@ Payroll microservice has a database with only one entity
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
-In the below diagrams primary keys are indicated in green, foreign keys are in orange and fields with default values are indicated in blue color
+In the below diagrams primary keys are indicated in green, foreign keys are in orange, fields with unique values are in black and fields with default values are indicated in blue color
 
 #### 1. HRCore database schema
 
