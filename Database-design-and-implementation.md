@@ -98,6 +98,7 @@ This database consists of 5 entities.
 |address|varchar|string|address of the employee|not nullable||
 |gender|varchar|string|gender of the employee|not nullable||
 |date_of_birth|datetime|date|birthday of the employee|not nullable||
+|appointment_date|datetime|date|employee appointment date|not nullable||
 |active_emp|numeric|numeric|employee is currently active or resigned|not nullable, default = 1||
 |suffix_title|varchar|Mr, Mrs, Miss, Dr|title of the employee|not nullable||
 |marritial_status|varchar|married, single, divorced, widowed, not available|employee marritial status|not nullable||
