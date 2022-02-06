@@ -166,7 +166,7 @@ In the below diagrams primary keys are indicated in green, foreign keys are in o
 
 #### 1. HRCore database schema
 
-![HRCore database schema](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/HRdbschema.JPG)
+![HRCore database schema](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/HRcoredbschema.JPG)
 
 #### 2. Payroll database schema
 
