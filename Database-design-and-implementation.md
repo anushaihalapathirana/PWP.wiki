@@ -134,7 +134,7 @@ This database consists of 5 entities.
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |role_id|int(256)|numbers|id of the role|unique, not nullable|primary key|
 |role_name|varchar(256)|string|name of the role|not nullable, unique||
-|code|varchar|string(256)|code of the role|not nullable, unique||
+|code|varchar(256)|string|code of the role|not nullable, unique||
 |description|varchar(256)|string|description for role|nullable||
 
 * Leave_plan model – all the employee planned leaves are stored in this database model. Employees can have multiple leave plans and one leave plan can relate to only one employee. This model has data fields including leave_plan id, leave type, the reason for the leave (optional), date, and the employee id as a foreign key
