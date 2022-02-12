@@ -166,7 +166,7 @@ In the below diagrams primary keys are indicated in green, foreign keys are in o
 
 #### 1. HRCore database schema
 
-![HRCore database schema](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/HRcoredbschema.JPG)
+![HRCore database schema](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/HRcoreschema.JPG)
 
 #### 2. Payroll database schema
 
@@ -211,8 +211,8 @@ In the below diagrams primary keys are indicated in green, foreign keys are in o
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Documentation and Implementation|Sameera Panditha Wickramasekara|| 
+|Documentation and Implementation|Anusha Ihalapathirana|| 
 |||| 
 |||| 
 |||| 
