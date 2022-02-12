@@ -91,7 +91,7 @@ This database consists of 5 entities.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|employee_id|int(128)|numbers|employee id|unique, not nullable|primary key|
+|employee_id|int(256)|numbers|employee id|unique, not nullable|primary key|
 |first_name|varchar(256)|string|first name of the employee|not nullable||
 |last_name|varchar(256)|string|last name of the employee|not nullable||
 |middle_name|varchar(256)|string|middle name of the employee|nullable||
@@ -125,7 +125,7 @@ This database consists of 5 entities.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |department_id|int(256)|numbers|id of the department|unique, not nullable|primary key|
-|name|varchar|string(256)|name of the department|not nullable, unique||
+|name|varchar(256)|string|name of the department|not nullable, unique||
 |description|varchar(256)|string|description for department|nullable||
 
 * Role model – Roles are the job titles, and this model is used to store the details related to the roles. Role id, role name, role code, and the description as an optional field.
