@@ -168,6 +168,12 @@ In the below diagrams primary keys are indicated in green, foreign keys are in o
 
 ![HRCore database schema](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/HRcoreschema.JPG)
 
+
+ER diagram that represent relationships among the entities
+
+![ER Diagram[(https://github.com/anushaihalapathirana/PWP/blob/master/uploads/erdiag.jpeg)
+
+
 #### 2. Payroll database schema
 
 ![Payroll database schema](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/payrollschema.JPG)
