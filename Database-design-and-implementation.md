@@ -171,7 +171,7 @@ In the below diagrams primary keys are indicated in green, foreign keys are in o
 
 ER diagram that represent relationships among the entities
 
-![ER Diagram[(https://github.com/anushaihalapathirana/PWP/blob/master/uploads/erdiag.jpeg)
+![ER Diagram](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/erdiag.jpeg)
 
 
 #### 2. Payroll database schema
