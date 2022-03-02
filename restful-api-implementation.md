@@ -160,6 +160,13 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 :pencil2: *Write your text here*
 
+**Addressability** - In the API, every resource can reach through a unique identifier. As an example, EmployeeItem resource has an endpoint to get employee data by providing a unique employee_id. request to http://127.0.0.1:5000/api/employees/1/ and http://127.0.0.1:5000/api/employees/2/ give different results.
+
+**Uniform interface** - The principle is to use HTTP methods for actions and follow HTTP standards for their implementation. We used HTTP protocol methods GET, POST, PUT and DELETE
+
+Example - EmployeeItem resource /api/employees/<employee_id> endpoint contains GET, PUT and Delete method implementations
+
+
 ---
 
 ## Extras
