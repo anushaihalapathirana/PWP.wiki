@@ -56,8 +56,10 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|RoleCollection       | /api/roles/   |This endpoint will use to retrieve all the roles and add new role to the system |GET, POST  | Yes |
+|RoleItem       | /api/roles/<Role:role>/| Use to access one item, update and delete item by providing role code | GET, PUT, DELETE | Yes|
+|OrganizationCollection  | /api/organizations/ |Use to retrieve all the organizations and add new organizations to the system |GET, POST  | Yes |
+|OrganizationItem | /api/organizations/<Organization:organization>/| Use to access one organization, update and delete item by providing organization id | GET, PUT, DELETE | Yes|
 
 ---
 
