@@ -166,6 +166,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 Example - EmployeeItem resource /api/employees/<employee_id> endpoint contains GET, PUT and Delete method implementations
 
+**Statelessness** - This principle states that client session data should not be stored on the server side.  TODO 
 
 ---
 
