@@ -166,7 +166,9 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 Example - EmployeeItem resource /api/employees/<employee_id> endpoint contains GET, PUT and Delete method implementations
 
-**Statelessness** - This principle states that client session data should not be stored on the server side.  TODO 
+**Statelessness** - This principle states that client session data should not be stored on the server-side. To track the user logins we are using API keys. The key is generated and stored in the database where these keys act as authentication tokens. Users can access the server anytime using the API key.
+
+
 
 ---
 
