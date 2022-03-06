@@ -54,6 +54,8 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
+Assumptions - Every employee, organization, the department has unique IDs which are given when creating the object. The role has unique code that can use to identify each role separately.
+
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |RoleCollection       | /api/roles/   |This endpoint will use to retrieve all the roles and add new role to the system |GET, POST  | Yes |
