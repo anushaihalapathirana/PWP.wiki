@@ -166,10 +166,11 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 **Uniform interface** - The principle is to use HTTP methods for actions and follow HTTP standards for their implementation. We used HTTP protocol methods GET, POST, PUT and DELETE
 
-Example - EmployeeItem resource /api/employees/<employee_id> endpoint contains GET, PUT and Delete method implementations
+Example - EmployeeItem resource /api/employees/<employee_id> endpoint contains GET, PUT and Delete method implementations to get single employee data, edit single employee data and delete an employee respectively.
 
 **Statelessness** - This principle states that client session data should not be stored on the server-side. To track the user logins we are using API keys. The key is generated and stored in the database where these keys act as authentication tokens. Users can access the server anytime using the API key.
 
+Example - Only admin, with admin key, can retrieve all employee list, add an employee, delete an employee, and edit employee. Other employees, with their authentication token can view his data. user with employee privileges cannot view all employee list , create or delete an employee.
 
 
 ---
