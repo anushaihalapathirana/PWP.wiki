@@ -209,6 +209,22 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 :pencil2: *Write your text here*
 
+URL Converters are a convenient way offered by the framework to convert string parameters in URL to python objects. In This project, we have used multiple converters to avoid the repetition of retrieving the objects from the database in the method body.
+
+|  Parameter     | Description | Example | Converter| Converts to |
+|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
+|{department_id} | Id of a department | D001 | DepartmentConverter | Department Object by finding the DB record by id and deserializing. Returns 404 Error if no Department is found |
+| {organization_id} | Id of an organization | O001 | OrganizationConverter | Organization Object by finding the DB record by id and deserializing. Returns 404 Error if no Organization is found |
+| {role_code} | Code of an role | MAN | RoleConverter| Role Object by finding the DB record by code and deserializing. Returns 404 Error if no Role is found |
+| {employee_id} | Id of an Employee | E001| EmployeeConverter | Employee Object by finding the DB record by employeeId and deserializing. Returns 404 Error if no Employee is found |
+| {leaveplan_id} | Id of a LeavePlan | 1 | LeavePlanConverter | LeavePlan Object by finding the DB record by Id and deserializing. Returns 404 Error if no Leave plan is found |
+
+**Why use converters ?**
+
+In the system, there are resource URLs with multiple parameters like `/organizations/{organization}/departments/{department}/roles/{role}/employees/` It is much more convenient to let these parameters be resolved before coming to the method body. In this system, they are appropriate because all of these resources have uniquely identifying attributes as the parameters.
+
+
+
 ---
 
 ### Schema Validation
@@ -225,6 +241,269 @@ Write a short description of your JSON schemas, including key decision making fo
 ---
 
 :pencil2: *Write your text here*
+
+In this project we have multiple JSON schema validations implemented.
+
+**Employee JSON schema**
+* Employee json schema validation is performed on POST and PUT operations
+* "first_name","last_name","address","gender","appointment_date","active_emp","mobile_no","basic_salary","account_number" are required attributes
+* optional attributes are allowed null values
+* date_of_birth and appoinment_date are validated to be iso format datetime strings
+* prefix_title and marital_status are validated to be one of values defined as enums
+
+<details><summary>Employee Schema</summary><p>
+
+```
+{
+   "type":"object",
+   "required":[
+      "first_name",
+      "last_name",
+      "address",
+      "gender",
+      "appointment_date",
+      "active_emp",
+      "mobile_no",
+      "basic_salary",
+      "account_number"
+   ],
+   "properties":{
+      "employee_id":{
+         "description":"Employee unique id",
+         "type":"string"
+      },
+      "first_name":{
+         "description":"Employee First name",
+         "type":"string"
+      },
+      "middle_name":{
+         "description":"Employee middle name",
+         "type":[
+            "string",
+            "null"
+         ]
+      },
+      "last_name":{
+         "description":"Employee last name",
+         "type":"string"
+      },
+      "address":{
+         "description":"Employee address",
+         "type":"string"
+      },
+      "gender":{
+         "description":"Employee gender",
+         "type":"string"
+      },
+      "date_of_birth":{
+         "description":"Employee date of birth",
+         "type":[
+            "string",
+            "null"
+         ],
+         "format":"date-time"
+      },
+      "appointment_date":{
+         "description":"Employee date of appoinment",
+         "type":"string",
+         "format":"date-time"
+      },
+      "prefix_title":{
+         "description":"Employee name title",
+         "type":[
+            "string",
+            "null"
+         ],
+         "enum":[
+            "MR",
+            "MISS",
+            "MRS",
+            "DR"
+         ]
+      },
+      "marritial_status":{
+         "description":"Employee merritial status",
+         "enum":[
+            "MARRIED",
+            "DIVORCED",
+            "SINGLE",
+            "WIDOWED",
+            "UNAVAILABLE"
+         ],
+         "type":[
+            "string",
+            "null"
+         ]
+      },
+      "mobile_no":{
+         "description":"Employee mobile number",
+         "type":"string"
+      },
+      "basic_salary":{
+         "description":"Employee basic salary",
+         "type":"number"
+      },
+      "account_number":{
+         "description":"Employee bank account number",
+         "type":"string"
+      }
+   }
+}
+
+```
+</p></details>
+
+**Organization JSON schema**
+* Organiation json schema validation is performed on POST and PUT operations
+* "organization_id","name","location" are required attributes
+* Every attribute is string type
+
+<details><summary>Organization Schema</summary><p>
+
+```
+{
+   "type":"object",
+   "required":[
+      "organization_id",
+      "name",
+      "location"
+   ],
+   "properties":{
+      "organization_id":{
+         "description":"organization id",
+         "type":"string"
+      },
+      "name":{
+         "description":"organization name",
+         "type":"string"
+      },
+      "location":{
+         "description":"organization location",
+         "type":"string"
+      }
+   }
+}
+
+```
+</p></details>
+
+
+**Department JSON schema**
+* Department json schema validation is performed on POST and PUT operations
+* "department_id","name" are required attributes
+* description is optional hence allowed null values
+
+<details><summary>Department Schema</summary><p>
+
+```
+{
+   "type":"object",
+   "required":[
+      "department_id",
+      "name"
+   ],
+   "properties":{
+      "department_id":{
+         "description":"department id",
+         "type":"string"
+      },
+      "name":{
+         "description":"department name",
+         "type":"string"
+      },
+      "description":{
+         "description":"department description",
+         "type":[
+            "string",
+            "null"
+         ]
+      }
+   }
+}
+
+```
+</p></details>
+
+**Role JSON schema**
+* Department json schema validation is performed on POST and PUT operations
+* "name","code" are required attributes
+* description is optional hence allowed null values
+
+<details><summary>Role Schema</summary><p>
+
+```
+{
+   "type":"object",
+   "required":[
+      "name",
+      "code"
+   ],
+   "properties":{
+      "name":{
+         "description":"Role's unique name",
+         "type":"string"
+      },
+      "code":{
+         "description":"unique code of role",
+         "type":"string"
+      },
+      "description":{
+         "description":"description of role",
+         "type":[
+            "string",
+            "null"
+         ]
+      }
+   }
+}
+```
+</p></details>
+
+**LeavePlan JSON schema**
+* Department json schema validation is performed on POST and PUT operations
+* "leave_type","leave_date" are required attributes
+* leave_type is one of enum type
+* leave_date is validated to be of iso datetime string
+
+<details><summary>LeavePlan Schema</summary><p>
+
+```
+{
+   "type":"object",
+   "required":[
+      "leave_type",
+      "leave_date"
+   ],
+   "properties":{
+      "leave_type":{
+         "description":"Type of leave",
+         "type":"string",
+         "enum":[
+            "MEDICAL",
+            "CASUAL",
+            "PATERNITY",
+            "MATERNITY",
+            "SABBATICAL",
+            "UNPAID"
+         ]
+      },
+      "leave_date":{
+         "description":"leave date",
+         "type":"string",
+         "format":"date-time"
+      },
+      "reason":{
+         "description":"reason for leave",
+         "type":[
+            "string",
+            "null"
+         ]
+      }
+   }
+}
+```
+</p></details>
+
 
 ---
 
