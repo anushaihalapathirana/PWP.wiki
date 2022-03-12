@@ -171,9 +171,48 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 **Addressability** - In the API, every resource can reach through a unique identifier. As an example, EmployeeItem resource has an endpoint to get employee data by providing a unique employee_id. request to http://127.0.0.1:5000/api/employees/1/ and http://127.0.0.1:5000/api/employees/2/ give different results.
 
+All the resources are addressable through a unique identifier. 
+1. Role - using unique code API provids facilities to delete edit and view role data
+     - /api/roles/MAN/ - for manager
+     - /api/roles/ENG/ - for engineer
+2. Organization - using unique id API provids facilities to delete edit and view organization data 
+     - /api/organizations/O01/ 
+     - /api/organizations/O02/
+3. Department - using unique id API provids facilities to delete edit and view department data 
+     - /api/departments/D01/ 
+     - /api/departments/D02/
+4. Employee - using unique id API provids facilities to delete edit and view employee data 
+     - /api/employees/E01/ 
+     - /api/employees/E02/
+    
+    Can view employee list by providing unique organization id, department id or role code
+
+5. Leave Plan - using unique employee id API provids facilities to view employee leave plan data 
+     - /api/employees/E01/leaveplans
+     - /api/employees/E02/leaveplans
+
+     Cna view leave plan data by providing unique leave plan id
+
 **Uniform interface** - The principle is to use HTTP methods for actions and follow HTTP standards for their implementation. We used HTTP protocol methods GET, POST, PUT and DELETE
 
 Example - EmployeeItem resource /api/employees/<employee_id> endpoint contains GET, PUT and Delete method implementations to get single employee data, edit single employee data and delete an employee respectively.
+
+1. GET used to return the resource representation
+ - RoleCollection has a GET method that returns role list in the database
+ - RoleItem has a GET method that returns only the role given in the URI
+  Similar to Role GET functionality, all other 4 resources has this functionality implemented
+
+2. PUT used to change the resource state
+ - RoleItem resource has a PUT method that edits the role mentioned in the URI parameter
+ Similar to Role GET functionality, all other 4 resources has this functionality implemented
+
+3. POST used to create resources
+- RoleCollection resource has a POST method that add the new role
+ Similar to Role POST functionality, all other 4 resources has this functionality implemented
+
+4. DELETE removes a resource from the server
+- RoleItem resource has DELETE method that deletes the role mentioned in the URI parameter
+ Similar to Role DELETE functionality, all other 4 resources has this functionality implemented
 
 **Statelessness** - This principle states that client session data should not be stored on the server-side. To track the user logins we are using API keys. The key is generated and stored in the database where these keys act as authentication tokens. Users can access the server anytime using the API key.
 
