@@ -72,7 +72,7 @@ Users can apply for one day's leave at a time. Cannot select multiple dates.
 |DepartmentCollection  | /api/departments/ |Use to retrieve the department list and add new department to the system |GET, POST  | Yes |
 |DepartmentItem | /api/departments/{department_id}/| Use to view one department, update and delete department by providing department id | GET, PUT, DELETE | Yes|
 |EmployeeByRlationCollection  |  "api/organizations/{organization_id}/departments/{department_id}/roles/{roleCode}/employees/", "api/organizations/{organization_id}/departments/{department_id}/employees/", "api/organizations/{organization_id}/employees/", "api/organizations/{organization_id}/roles/{roleCode}/employees/", "api/employees/" |Can get employee list based on organization, department, role using this all 5 URLs |GET  | Yes |
-|EmployeeCollection | api/organizations/{organization_id}/departments/{department_id}/roles/{roleCode}/employees/|TODO SAMEERA why we need this? | POST | Yes|
+|EmployeeCollection | api/organizations/{organization_id}/departments/{department_id}/roles/{roleCode}/employees/|Users can add employee to the system by only using this API call. Need to provide organization id, department id and role code to add employee to the system | POST | Yes|
 |EmployeeItem | api/employees/{employee_id}/|Use to access one employee, edit and delete data | GET, PUT, DELETE | Yes|
 |LeavePlanByEmployeellection  | api/employees/{employee_id}/leaveplans/ |Use to get all the leave plans of given employee and add leave plan to an employee|GET, POST | Yes |
 |LeavePlanItem | api/leaveplans/{leaveplan_id}/|Use to edit and delete a leave plan| PUT, DELETE | Yes|
@@ -265,8 +265,8 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+||Sameera Wickramasekara|| 
+||Anusha Ihalapathriana|| 
 |||| 
 |||| 
 
