@@ -216,8 +216,11 @@ Example - EmployeeItem resource /api/employees/<employee_id> endpoint contains G
 
 **Statelessness** - This principle states that client session data should not be stored on the server-side. To track the user logins we are using API keys. The key is generated and stored in the database where these keys act as authentication tokens. Users can access the server anytime using the API key.
 
-Example - Only admin, with admin key, can retrieve all employee list, add an employee, delete an employee, and edit employee. Other employees, with their authentication token can view his data. user with employee privileges cannot view all employee list , create or delete an employee.
+Example - Use API keys to track the user. Only admin, with admin key, can retrieve all employee list, add an employee, delete an employee, and edit an employee. Other employees, with their authentication token can view his data. user with employee privileges cannot view all employee list , create or delete an employee.
 
+every HTTP request happens in complete isolation. 
+The server doesn't save the information of previous requests.
+For example we cannot access the next employee using "next employee" we have to provide the next employee id
 
 ---
 
