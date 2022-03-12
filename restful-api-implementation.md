@@ -54,7 +54,14 @@ A list of all implemented resources. Consider that you do not need to implement 
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-Assumptions - Every employee, organization, the department has unique IDs which are given when creating the object. The role has unique code that can use to identify each role separately.
+**Assumptions**
+
+Every employee, organization, the department has unique IDs which are given when creating the object. The role has unique code that can use to identify each role separately.
+
+Users are not allowed to change these unique IDs in the PUT API calls.
+
+Users can apply for one day's leave at a time. Cannot select multiple dates.
+
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
