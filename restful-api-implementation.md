@@ -601,8 +601,11 @@ There are two types of users currently in the system. Admins and Employees
 Admins have the privilege to perform GET,PUT,POST,DELETE operations on all the resources
 Employees only have the ability to GET,POST,DELETE,PUT operations to their own resources Ex: update their information
 
-Currently Role, Department, Organization and Employee resource endpoints are protected by the authentication scheme for Admin.
-Employee resource GET one employee item and PUT endpoints are protected by both Admin and Employee authentication
+Currently Role, Department, Organization and Employee resource endpoints are protected by the authentication scheme for Admin. It is important that admin have all the privilages including DELETE and EDIT all the resource. 
+
+However, Employee should have limited privilages. Employee can only view his employee data and edit it. Employee resource GET one employee item and PUT endpoints are protected by both Admin and Employee authentication.
+
+It is important that employee have access and edit privilages for his/her leaveplans. This feature is not implemented yet.
 
 Key distribution will be done at the time of registration. Each client will receive an API key at the time of registration. This key will be either an
 Admin key or an Employee Key. The client will only be able to access the protected resources if the `HRSystem-Api-Key` Header is present in the API call
