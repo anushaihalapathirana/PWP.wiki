@@ -216,11 +216,8 @@ Example - EmployeeItem resource /api/employees/<employee_id> endpoint contains G
 
 **Statelessness** - This principle states that client session data should not be stored on the server-side. To track the user logins we are using API keys. The key is generated and stored in the database where these keys act as authentication tokens. Users can access the server anytime using the API key.
 
-Example - Use API keys to track the user. Only admin, with admin key, can retrieve all employee list, add an employee, delete an employee, and edit an employee. Other employees, with their authentication token can view his data. user with employee privileges cannot view all employee list , create or delete an employee.
+Example - Only admin, with admin key, can retrieve all employee list, add an employee, delete an employee, and edit employee. Other employees, with their authentication token can view his data. user with employee privileges cannot view all employee list , create or delete an employee.
 
-every HTTP request happens in complete isolation. 
-The server doesn't save the information of previous requests.
-For example we cannot access the next employee using "next employee" we have to provide the next employee id
 
 ---
 
@@ -564,6 +561,25 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 :pencil2: *Write your text here*
 
+In this project all the GET endpoints for Employee resource are cached. 
+It is cache because Employee is the most frequently accessed resource and also where all the other resources are relationally mapped
+The cache is indefinite and is manually cleared whenever a POST,PUT or DELETE on the Employee resource is triggered
+
+following endpoints are cached
+|  Endpoint     | 
+|:-------------------: |
+|/organizations/<Organization:organization>/departments/<Department:department>/roles/<Role:role>/employees/|
+| /organizations/<Organization:organization>/departments/<Department:department>/employees/ |
+| /organizations/<Organization:organization>/employees/ |
+|/organizations/<Organization:organization>/roles/<Role:role>/employees/ |
+| /employees/ |
+
+
+Other resources GET endpoints have no cache implemented because they provide no additional performance gain with the low number of API calls that will happen from a client
+
+
+
+
 ---
 
 ### Authentication
@@ -580,6 +596,16 @@ Explain your authentication scheme here. Describe the authentication requirement
 ---
 
 :pencil2: *Write your text here*
+
+There are two types of users currently in the system. Admins and Employees
+Admins have the privilege to perform GET,PUT,POST,DELETE operations on all the resources
+Employees only have the ability to GET,POST,DELETE,PUT operations to their own resources Ex: update their information
+
+Currently the Employee resource endpoints are protected by the authentication scheme. 
+
+Key distribution will be done at the time of registration. Each client will receive an API key at the time of registration. This key will be either an
+Admin key or an Employee Key. The client will only be able to access the protected resources if the `HRSystem-Api-Key` Header is present in the API call
+
 
 ---
 
