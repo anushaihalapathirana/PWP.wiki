@@ -66,16 +66,16 @@ Users can apply for one day's leave at a time. Cannot select multiple dates.
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |RoleCollection       | /api/roles/   |This endpoint will use to retrieve all the roles and add new role to the system |GET, POST  | Yes |
-|RoleItem       | /api/roles/<Role:role>/| Use to access one item, update and delete item by providing role code | GET, PUT, DELETE | Yes|
+|RoleItem       | /api/roles/{roleCode}/| Use to access one item, update and delete item by providing role code | GET, PUT, DELETE | Yes|
 |OrganizationCollection  | /api/organizations/ |Use to retrieve all the organizations and add new organizations to the system |GET, POST  | Yes |
-|OrganizationItem | /api/organizations/<Organization:organization>/| Use to access one organization, update and delete item by providing organization id | GET, PUT, DELETE | Yes|
+|OrganizationItem | /api/organizations/{organization_id}/| Use to access one organization, update and delete item by providing organization id | GET, PUT, DELETE | Yes|
 |DepartmentCollection  | /api/departments/ |Use to retrieve the department list and add new department to the system |GET, POST  | Yes |
-|DepartmentItem | /api/departments/<Department:department>/| Use to view one department, update and delete department by providing department id | GET, PUT, DELETE | Yes|
-|EmployeeByRlationCollection  | "api/organizations/<Organization:organization>/departments/<Department:department>/roles/<Role:role>/employees/", "api/organizations/<Organization:organization>/departments/<Department:department>/employees/", "api/organizations/<Organization:organization>/employees/", "api/organizations/<Organization:organization>/roles/<Role:role>/employees/", "api/employees/" |TODO SAMEERA |GET  | Yes |
-|EmployeeCollection | api/organizations/<Organization:organization>/departments/<Department:department>/roles/<Role:role>/employees/|TODO SAMEERA why we need this? | POST | Yes|
-|EmployeeItem | api/employees/<Employee:employee>/|Use to access one employee, edit and delete data | GET, PUT, DELETE | Yes|
-|LeavePlanByEmployeellection  | api/employees/<Employee:employee>/leaveplans/ |Use to get all the leave plans of given employee and add leave plan to an employee|GET, POST | Yes |
-|LeavePlanItem | api/leaveplans/<LeavePlan:leaveplan>/|Use to edit and delete a leave plan| PUT, DELETE | Yes|
+|DepartmentItem | /api/departments/{department_id}/| Use to view one department, update and delete department by providing department id | GET, PUT, DELETE | Yes|
+|EmployeeByRlationCollection  | "api/organizations/{organization_id}/departments/{department_id}/roles/{roleCode}/employees/", "api/organizations/{organization_id}/departments/{department_id}/employees/", "api/organizations/{organization_id}/employees/", "api/organizations/{organization_id}/roles/{roleCode}/employees/", "api/employees/" |TODO SAMEERA |GET  | Yes |
+|EmployeeCollection | api/organizations/{organization_id}/departments/{department_id}/roles/{roleCode}/employees/|TODO SAMEERA why we need this? | POST | Yes|
+|EmployeeItem | api/employees/{employee_id}/|Use to access one employee, edit and delete data | GET, PUT, DELETE | Yes|
+|LeavePlanByEmployeellection  | api/employees/{employee_id}/leaveplans/ |Use to get all the leave plans of given employee and add leave plan to an employee|GET, POST | Yes |
+|LeavePlanItem | api/leaveplans/{leaveplan_id}/|Use to edit and delete a leave plan| PUT, DELETE | Yes|
 
 ---
 
