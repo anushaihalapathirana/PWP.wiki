@@ -200,19 +200,23 @@ Example - EmployeeItem resource /api/employees/<employee_id> endpoint contains G
 1. GET used to return the resource representation
  - RoleCollection has a GET method that returns role list in the database
  - RoleItem has a GET method that returns only the role given in the URI
-  Similar to Role GET functionality, all other 4 resources has this functionality implemented
+  
+Similar to Role GET functionality, all other 4 resources has this functionality implemented
 
 2. PUT used to change the resource state
  - RoleItem resource has a PUT method that edits the role mentioned in the URI parameter
- Similar to Role GET functionality, all other 4 resources has this functionality implemented
+ 
+Similar to Role GET functionality, all other 4 resources has this functionality implemented
 
 3. POST used to create resources
 - RoleCollection resource has a POST method that add the new role
- Similar to Role POST functionality, all other 4 resources has this functionality implemented
+ 
+Similar to Role POST functionality, all other 4 resources has this functionality implemented
 
 4. DELETE removes a resource from the server
 - RoleItem resource has DELETE method that deletes the role mentioned in the URI parameter
- Similar to Role DELETE functionality, all other 4 resources has this functionality implemented
+ 
+Similar to Role DELETE functionality, all other 4 resources has this functionality implemented
 
 **Statelessness** - This principle states that client session data should not be stored on the server-side. To track the user logins we are using API keys. The key is generated and stored in the database where these keys act as authentication tokens. Users can access the server anytime using the API key.
 
