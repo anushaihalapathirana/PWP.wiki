@@ -608,8 +608,10 @@ Explain your authentication scheme here. Describe the authentication requirement
 :pencil2: *Write your text here*
 
 There are two types of users currently in the system. Admins and Employees
+
 Admins have the privilege to perform GET,PUT,POST,DELETE operations on all the resources
-Employees only have the ability to GET,POST,DELETE,PUT operations to their own resources Ex: update their information
+
+Employees only have the ability to GET,PUT operations to their own resources Ex: update their information
 
 Currently Role, Department, Organization and Employee resource endpoints are protected by the authentication scheme for Admin. It is important that admin have all the privilages including DELETE and EDIT all the resource. 
 
