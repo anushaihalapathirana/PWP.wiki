@@ -220,7 +220,12 @@ Similar to Role DELETE functionality, all other 4 resources has this functionali
 
 **Statelessness** - This principle states that client session data should not be stored on the server-side. To track the user logins we are using API keys. The key is generated and stored in the database where these keys act as authentication tokens. Users can access the server anytime using the API key.
 
-Example - Only admin, with admin key, can retrieve all employee list, add an employee, delete an employee, and edit employee. Other employees, with their authentication token can view his data. user with employee privileges cannot view all employee list , create or delete an employee.
+we are not storing authentication details in client. We provide authentication tokens with each request in the headers. this make each request stand alone and not affected by previous requests that happen with the same client in the past.
+
+
+Example - Only admin, with admin key, can retrieve all employee list, add an employee, delete an employee, and edit employee. send admin token in each API call header
+
+Other employees, with their authentication token can view his data. user with employee privileges cannot view all employee list , create or delete an employee. send employee token in each API call header
 
 
 ---
