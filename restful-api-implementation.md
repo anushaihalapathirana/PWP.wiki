@@ -572,6 +572,7 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 In this project all the GET endpoints for Employee resource are cached. 
 It is cache because Employee is the most frequently accessed resource and also where all the other resources are relationally mapped
+
 The cache is indefinite and is manually cleared whenever a POST,PUT or DELETE on the Employee resource is triggered
 
 following endpoints are cached
