@@ -64,7 +64,7 @@ Include a state diagram of your application, in which each resource is a state. 
 
 :pencil2: *Draw here your state machine diagram*
 
-![Figure 1](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/hypermedia.jpg)
+![Figure 1](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/dl4.jpg)
 
 ---
 
