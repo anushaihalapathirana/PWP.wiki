@@ -76,7 +76,6 @@ Users can apply for one day's leave at a time. Cannot select multiple dates.
 |EmployeeByRlationCollection  |   "api/organizations/{organization_id}/departments/{department_id}/employees/"|Can get employee list based on organization and department |GET  | Yes |
 |EmployeeByRlationCollection  |  "api/organizations/{organization_id}/employees/"|Can get employee list based on organization |GET  | Yes |
 |EmployeeByRlationCollection  |  "api/organizations/{organization_id}/roles/{roleCode}/employees/"|Can get employee list based on organization and role|GET  | Yes |
-
 |EmployeeCollection | api/organizations/{organization_id}/departments/{department_id}/roles/{roleCode}/employees/|Users can add employee to the system by only using this API call. Need to provide organization id, department id and role code to add employee to the system | POST | Yes|
 |EmployeeItem | api/employees/{employee_id}/|Use to access one employee, edit and delete data | GET, PUT, DELETE | Yes|
 |LeavePlanByEmployeellection  | api/employees/{employee_id}/leaveplans/ |Use to get all the leave plans of given employee and add leave plan to an employee|GET, POST | Yes |
