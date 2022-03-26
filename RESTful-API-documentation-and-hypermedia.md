@@ -127,7 +127,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+||Sameera Panditha Wickramasekara|| 
+||Anusha Ihalapathirana|| 
 |||| 
 |||| 
