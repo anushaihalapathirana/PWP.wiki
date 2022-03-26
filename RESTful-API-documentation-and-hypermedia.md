@@ -166,6 +166,9 @@ For all resources you must cover:
 
 :pencil2: <strong>Put the link to your API documentation here</strong>
 
+[http://127.0.0.1:5000/apidocs/](http://127.0.0.1:5000/apidocs/)
+
+Run the project as mentioned in the [Readme file](https://github.com/anushaihalapathirana/PWP) and go to the above link
 
 ---
 
