@@ -185,6 +185,14 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 :pencil2: <strong>Write your description here</strong>
 
+We used the Mason hypermedia type for this project.
+
+Reasons for selecting Mason
+* we decide to use that because we are familiar with Mason(from exercise 3) and also it help us to build standardized hypermedia-enabled services.
+* Mason also provides a way to standardize error handling in our API and it will provide helpful information when developing the client.
+* It is based on JSON which is what we are familiar with and it helps us to understand the concepts. 
+
+
 
 ---
 
