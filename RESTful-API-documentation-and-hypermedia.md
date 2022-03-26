@@ -66,6 +66,70 @@ Include a state diagram of your application, in which each resource is a state. 
 
 ![Figure 1](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/dl4.jpg)
 
+
+
+Our system has five separate branches in the URI tree and has transitions between branches.
+
+Employee resource has "department", "role", "organization" and "leave" to reach other branches and vise versa.
+Also it has "collection" to reach EmployeeCollection resource 
+Similarly as example,
+Employee resource has "by-org" transition to EmployeeByOrganization to get the employee list related to that organization
+and EmployeeByOrganization has item transition to Employee.
+
+Below table shows the transitions with description for custom relations
+
+|**From resource** | **transition**|**To resource**|**custom**|**desctiption for custom**|
+|:------: |:----------:|:----------------:|:----------------:|:----------------:|
+|RoleCollection|add-role|RoleCollection|yes|link relation to add a new role to collection|
+|RoleCollection|item|Role|no||
+|Role|edit|Role|no||
+|Role|delete|Role|no||
+|Role|collection|RoleCollection|no||
+|OrganizationCollection|add-org|OrganizationCollection|yes|link relation to add a new organization to collection|
+|OrganizationCollection|item|Organization|no||
+|Organization|edit|Organization|no||
+|Organization|delete|Organization|no||
+|Organization|collection|OrganizationCollection|no||
+|DepartmentCollection|add-dept|DepartmentCollection|yes|link relation to add a new department to collection|
+|DepartmentCollection|item|Department|no||
+|Department|edit|Department|no||
+|Department|delete|Department|no||
+|Department|collection|DepartmentCollection|no||
+|LeaveplanCollection|add-leave|LeaveplanCollection|yes|link relation to add a new leave to collection|
+|LeaveplanCollection|item|Leaveplan|no||
+|Leaveplan|edit|Leaveplan|no||
+|Leaveplan|delete|Leaveplan|no||
+|Leaveplan|collection|LeaveplanCollection|no||
+|Employee|edit|Employee|no||
+|Employee|delete|Employee|no||
+|Employee|add-leave|Employee|yes|link relation to add a new leave to employee|
+|Employee|department|Department|yes|link relation to get department of the employee|
+|Employee|leaves|LeaveplanCollection|yes|link relation to get leaves of the employee|
+|Employee|role|Role|yes|link relation to get role of the employee|
+|Employee|organization|Organization|yes|link relation to get organization of the employee|
+|Employee|collection|EmployeeCollection|no||
+|Employee|by-org-role|EmployeeByOrganization&Role|yes|link relation to get the list of employees of same organization and role|
+|Employee|by-org|EmployeeByOrganization|yes|link relation to get the list of employees of same organization|
+|Employee|by-org-dept|EmployeeByOrganization&Department|yes|link relation to get the list of employees of same organization and department|
+|Employee|by-org-dept-role|EmployeeByOrganization&Department&Role|yes|link relation to get the list of employees of same organization, dept and role|
+|EmployeeCollection|item|Employee|no||
+|EmployeeByOrganization&Role|item|Employee|no||
+|EmployeeByOrganization&Role|up|EmployeeCollection|no||
+|EmployeeByOrganization&Role|organization|Organization|yes|link relation to get the organization that employees are belongs to|
+|EmployeeByOrganization&Role|role|Role|yes|link relation to get the role that employees are belongs to|
+|EmployeeByOrganization|up|EmployeeCollection|no||
+|EmployeeByOrganization|item|Employee|no||
+|EmployeeByOrganization|organization|Organization|yes|link relation to get the organization that employees are belongs to|
+|EmployeeByOrganization&Department|up|EmployeeCollection|no||
+|EmployeeByOrganization&Department|item|Employee|no||
+|EmployeeByOrganization&Department|organization|Organization|yes|link relation to get the organization that employees are belongs to|
+|EmployeeByOrganization&Department|department|Department|yes|link relation to get the department that employees are belongs to|
+|EmployeeByOrganization&Department&Role|add-employee|EmployeeByOrganization&Department&Role|yes|link relation to add new employee|
+|EmployeeByOrganization&Department&Role|role|Role|yes|link relation to get the role that employees are belongs to|
+|EmployeeByOrganization&Department&Role|item|Employee|no||
+|EmployeeByOrganization&Department&Role|up|EmployeeCollection|no||
+|EmployeeByOrganization&Department&Role|organization|Organization|yes|link relation to get the organization that employees are belongs to|
+|EmployeeByOrganization&Department&Role|department|Department|yes|link relation to get the department that employees are belongs to|
 ---
 
 
