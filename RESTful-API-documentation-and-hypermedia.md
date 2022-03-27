@@ -204,6 +204,7 @@ When we implement the hypermedia we followed that diagram we designed.
 The below table contains the custom link relations defined in our API namespace (hrsys) and the reasons for adding it.
 
 |**Custom link relation**|**Reason**|
+|:----------------:|:----------------:|
 |hrsys:role|To get role item|
 |hrsys:delete-role| need to delete role. no IANA standard method for delete|
 |hrsys:add-role|Thhis needs to add new role|
@@ -211,7 +212,7 @@ The below table contains the custom link relations defined in our API namespace 
 |hrsys:organization|To get organization item|
 |hrsys:add-organization| To add organization to the collection|
 |hrsys:add-employee|Add an employee to the collection|
-|hrsys: employee|To get employee item|
+|hrsys:employee|To get employee item|
 |hrsys:delete-employee|To delete an employee. No IANA standard method for delete|
 |hrsys:by-org|To get employees by organization|
 |hrsys:by-org-dept|To get employees by organization and department|
