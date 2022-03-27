@@ -72,17 +72,17 @@ Note - We decided to keep different colors for different models to reduce the co
 
 Our system has five separate branches in the URI tree and has transitions between branches.
 
-Employee resource has "department", "role", "organization" and "leave" to reach other branches and vise versa.
-Also it has "collection" to reach EmployeeCollection resource 
-Similarly as example,
-Employee resource has "by-org" transition to EmployeeByOrganization to get the employee list related to that organization
-and EmployeeByOrganization has item transition to Employee.
+_some of the Employee state transitions are explained below_
 
-Below table shows the transitions with description for custom relations
+Employee resource has transitions to reach other branches(Department, organizatoin, role and leave) and is similar to the other branches.
+Also, it has a transition named "collection" to reach EmployeeCollection resource 
+Employee resource has "by-org" transition to EmployeeByOrganization state and EmployeeByOrganization has item transition to reach Employee state.
+
+The below table shows the transitions with descriptions for custom relations
 
 |**From resource** | **transition**|**To resource**|**custom**|**desctiption for custom**|
 |:------: |:----------:|:----------------:|:----------------:|:----------------:|
-|RoleCollection|add-role|RoleCollection|yes|link relation to add a new role to collection|
+|RoleCollection|add-role|RoleCollection|yes|transition to the same state|
 |RoleCollection|item|Role|no||
 |RoleCollection|employee-all|employeeCollection|yes|link relation to get employee list|
 |Role|edit|Role|no||
