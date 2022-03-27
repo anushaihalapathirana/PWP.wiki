@@ -84,6 +84,7 @@ Below table shows the transitions with description for custom relations
 |:------: |:----------:|:----------------:|:----------------:|:----------------:|
 |RoleCollection|add-role|RoleCollection|yes|link relation to add a new role to collection|
 |RoleCollection|item|Role|no||
+|RoleCollection|employee-all|employeeCollection|yes|link relation to get employee list|
 |Role|edit|Role|no||
 |Role|delete|Role|no||
 |Role|collection|RoleCollection|no||
@@ -92,8 +93,10 @@ Below table shows the transitions with description for custom relations
 |Organization|edit|Organization|no||
 |Organization|delete|Organization|no||
 |Organization|collection|OrganizationCollection|no||
+|OrganizationCollection|employee-all|employeeCollection|yes|link relation to get employee list|
 |DepartmentCollection|add-dept|DepartmentCollection|yes|link relation to add a new department to collection|
 |DepartmentCollection|item|Department|no||
+|DepartmentCollection|employee-all|employeeCollection|yes|link relation to get employee list|
 |Department|edit|Department|no||
 |Department|delete|Department|no||
 |Department|collection|DepartmentCollection|no||
@@ -102,6 +105,7 @@ Below table shows the transitions with description for custom relations
 |Leaveplan|edit|Leaveplan|no||
 |Leaveplan|delete|Leaveplan|no||
 |Leaveplan|collection|LeaveplanCollection|no||
+|Leaveplan|employee|Employee|yes|link relation to get employee data|
 |Employee|edit|Employee|no||
 |Employee|delete|Employee|no||
 |Employee|add-leave|Employee|yes|link relation to add a new leave to employee|
