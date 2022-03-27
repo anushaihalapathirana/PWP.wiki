@@ -64,6 +64,8 @@ Include a state diagram of your application, in which each resource is a state. 
 
 :pencil2: *Draw here your state machine diagram*
 
+Note - We decided to keep different colors for different models to reduce the complexity.
+
 ![Figure 1](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/dl4.jpg)
 
 
