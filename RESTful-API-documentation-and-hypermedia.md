@@ -178,6 +178,23 @@ For all resources you must cover:
 
 Run the project as mentioned in the [Readme file](https://github.com/anushaihalapathirana/PWP) and go to the above link
 
+
+Documentation of a profile with link relations and semantic descriptors are listed below
+
+* Role item profile - [http://127.0.0.1:5000/profiles/role_item/](http://127.0.0.1:5000/profiles/role_item/)
+* Role collection profile - [http://127.0.0.1:5000/profiles/role_collection/](http://127.0.0.1:5000/profiles/role_collection/)
+* Organization item profile - [http://127.0.0.1:5000/profiles/organization_item/](http://127.0.0.1:5000/profiles/organization_item/)
+* Organization collection profile - [http://127.0.0.1:5000/profiles/organization_collection/](http://127.0.0.1:5000/profiles/organization_collection/)
+* Department item profile - [http://127.0.0.1:5000/profiles/department_item/](http://127.0.0.1:5000/profiles/department_item/)
+* Department collection profile - [http://127.0.0.1:5000/profiles/department_collection/](http://127.0.0.1:5000/profiles/department_collection/)
+* Employee item profile - [http://127.0.0.1:5000/profiles/employee_item/](http://127.0.0.1:5000/profiles/employee_item/)
+* Employee by relation collection profile -[ http://127.0.0.1:5000/profiles/employee_by_relation_collection/]( http://127.0.0.1:5000/profiles/employee_by_relation_collection/)
+* LeavePlan item profile - [http://127.0.0.1:5000/profiles/leaveplan_item/](http://127.0.0.1:5000/profiles/leaveplan_item/)
+* LeavePlan collection profile - [http://127.0.0.1:5000/profiles/leaveplan_collection/](http://127.0.0.1:5000/profiles/leaveplan_collection/)
+
+* Error profile - [http://127.0.0.1:5000/profiles/error/](http://127.0.0.1:5000/profiles/error/)
+
+
 ---
 
 ## Hypermedia Implementation
