@@ -75,7 +75,9 @@ Our system has five separate branches in the URI tree and has transitions betwee
 _some of the Employee state transitions are explained below_
 
 Employee resource has transitions to reach other branches(Department, organizatoin, role and leave) and is similar to the other branches.
-Also, it has a transition named "collection" to reach EmployeeCollection resource 
+
+Also, it has a transition named "collection" to reach EmployeeCollection resource.
+
 Employee resource has "by-org" transition to EmployeeByOrganization state and EmployeeByOrganization has item transition to reach Employee state.
 
 The below table shows the transitions with descriptions
