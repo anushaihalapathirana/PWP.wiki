@@ -214,8 +214,8 @@ The below table contains the custom link relations defined in our API namespace 
 |**Custom link relation**|**Reason**|
 |:----------------:|:----------------:|
 |hrsys:role|To get role item|
-|hrsys:delete-role| need to delete role. no IANA standard method for delete|
-|hrsys:add-role|Thhis needs to add new role|
+|hrsys:delete-role| To delete role. no IANA standard method for delete|
+|hrsys:add-role|To add new role|
 |hrsys:delete-organization|To delete and organization. no IANA standard method for delete|
 |hrsys:organization|To get organization item|
 |hrsys:add-organization| To add organization to the collection|
@@ -228,7 +228,7 @@ The below table contains the custom link relations defined in our API namespace 
 |hrsys:by-org-dept-role|To get employees by org, dept and role|
 |hrsys:employee-all|To get all the employees in all organizations|
 |hrsys:add-dept|To add a new department|
-|hrsys:delete-dept|need to delete department. no IANA standard method for delete|
+|hrsys:delete-dept|To delete department. no IANA standard method for delete|
 |hrsys:department|To get department item|
 |hrsys:add-leave|To add a new leave for employee|
 |hrsys:leaves|To get employee planned leaves|
