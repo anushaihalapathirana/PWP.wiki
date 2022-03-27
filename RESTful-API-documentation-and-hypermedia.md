@@ -192,8 +192,10 @@ Documentation of a profile with link relations and semantic descriptors are list
 * LeavePlan item profile - [http://127.0.0.1:5000/profiles/leaveplan_item/](http://127.0.0.1:5000/profiles/leaveplan_item/)
 * LeavePlan collection profile - [http://127.0.0.1:5000/profiles/leaveplan_collection/](http://127.0.0.1:5000/profiles/leaveplan_collection/)
 
-* Error profile - [http://127.0.0.1:5000/profiles/error/](http://127.0.0.1:5000/profiles/error/)
+Error profile and link relation url
 
+* Error profile - [http://127.0.0.1:5000/profiles/error/](http://127.0.0.1:5000/profiles/error/)
+* Link relations - [http://127.0.0.1:5000/hr_system/link-relations/](http://127.0.0.1:5000/hr_system/link-relations/)
 
 ---
 
