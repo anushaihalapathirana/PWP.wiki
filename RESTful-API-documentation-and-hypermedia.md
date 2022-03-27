@@ -196,6 +196,9 @@ Reasons for selecting Mason
 * It is based on JSON which is what we are familiar with and it helps us to understand the concepts. 
 
 
+Connectedness in API means starting from one resource it is possible to reach every resource (by following hypermedia links).
+It is easy to figure out by state diagram, as we described in the "Resource relations" section. In that, it is possible to reach every resource, starting from any resource.
+When we implement the hypermedia we followed that diagram we designed.
 
 ---
 
