@@ -80,8 +80,8 @@ Employee resource has "by-org" transition to EmployeeByOrganization state and Em
 
 The below table shows the transitions with descriptions
 
-|**From resource** | **transition**|**To resource**|**desctiption for custom**|
-|:------: |:----------:|:----------------:|:----------------:|:----------------:|
+|**From resource**| **transition**|**To resource**|**desctiption for custom**|
+|:------:|:----------------:|:----------------:|:----------------:|
 |RoleCollection|add-role|RoleCollection|transition to the same state|
 |RoleCollection|item|Role|transotion to role item|
 |RoleCollection|employee-all|employeeCollection|transotion to get employee list|
