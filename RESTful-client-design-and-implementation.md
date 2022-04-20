@@ -68,6 +68,8 @@ This system will provide streamlined processes that increase the productivity an
 
 We are using RESTful API to manage employee data, organization data, department data, role data, leave data, and payroll-related data. 
 All the resources have REST endpoints for GET, POST(add), DELETE, and PUT(edit) functionalities.
+
+
 ---
 
 ### Functional requirements
