@@ -70,6 +70,7 @@ We are using RESTful API to manage employee data, organization data, department 
 All the resources have REST endpoints for GET, POST(add), DELETE, and PUT(edit) functionalities.
 
 Application provides facility for employees to access their data, apply leaves and modify selected fields.
+
 ---
 
 ### Functional requirements
