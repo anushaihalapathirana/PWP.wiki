@@ -80,64 +80,7 @@ Also, it has a transition named "collection" to reach EmployeeCollection resourc
 
 Employee resource has "by-org" transition to EmployeeByOrganization state and EmployeeByOrganization has item transition to reach Employee state.
 
-The below table shows the transitions with descriptions
 
-|**From resource**| **transition**|**To resource**|**desctiption for custom**|
-|:------:|:----------------:|:----------------:|:----------------:|
-|RoleCollection|add-role|RoleCollection|transition to the same state|
-|RoleCollection|item|Role|transotion to role item|
-|RoleCollection|employee-all|employeeCollection|transotion to get employee list|
-|Role|edit|Role|transotion to the same state|
-|Role|delete|Role|transotion to the same state|
-|Role|collection|RoleCollection|transition to role collection|
-|OrganizationCollection|add-org|OrganizationCollection|transotion to the same state|
-|OrganizationCollection|item|Organization|transotion to the organization item|
-|Organization|edit|Organization|transotion to the same state|
-|Organization|delete|Organization|transotion to the same state|
-|Organization|collection|OrganizationCollection|transotion to organization collection|
-|OrganizationCollection|employee-all|employeeCollection|transotion to the employee collectoin|
-|DepartmentCollection|add-dept|DepartmentCollection|transotion to the same state|
-|DepartmentCollection|item|Department|transotion to department state|
-|DepartmentCollection|employee-all|employeeCollection|transotion to employee collection|
-|Department|edit|Department|transotion to the same state|
-|Department|delete|Department|transotion to the same state|
-|Department|collection|DepartmentCollection|transotion to department collection|
-|LeaveplanCollection|add-leave|LeaveplanCollection|transotion to the same state|
-|LeaveplanCollection|item|Leaveplan|transotion to leave plan|
-|Leaveplan|edit|Leaveplan|transotion to the same state|
-|Leaveplan|delete|Leaveplan|transotion to the same state|
-|Leaveplan|collection|LeaveplanCollection|transotion to leave collection|
-|Leaveplan|employee|Employee|transotion to employee|
-|Employee|edit|Employee|transotion to the same state|
-|Employee|delete|Employee|transotion to the same state|
-|Employee|add-leave|Employee|transotion to the same state|
-|Employee|department|Department|transotion to department|
-|Employee|leaves|LeaveplanCollection|transotion to leave collection|
-|Employee|role|Role|transotion to the role|
-|Employee|organization|Organization|transotion to organization|
-|Employee|collection|EmployeeCollection|transotion to employee collection|
-|Employee|by-org-role|EmployeeByOrganization&Role|transotion to employees by organization and role|
-|Employee|by-org|EmployeeByOrganization|transotion to the employees by organization|
-|Employee|by-org-dept|EmployeeByOrganization&Department|transotion to employees by organization and department|
-|Employee|by-org-dept-role|EmployeeByOrganization&Department&Role|transotion to employees by organization, dept and role|
-|EmployeeCollection|item|Employee|transotion to the employee|
-|EmployeeByOrganization&Role|item|Employee|transotion to the employee|
-|EmployeeByOrganization&Role|up|EmployeeCollection|transotion to the employee collection|
-|EmployeeByOrganization&Role|organization|Organization|transotion to the org|
-|EmployeeByOrganization&Role|role|Role|transotion to the role|
-|EmployeeByOrganization|up|EmployeeCollection|transotion to the employee collection|
-|EmployeeByOrganization|item|Employee|transotion to the employee|
-|EmployeeByOrganization|organization|Organization|transotion to the org|
-|EmployeeByOrganization&Department|up|EmployeeCollection|transotion to the employee collection|
-|EmployeeByOrganization&Department|item|Employee|transotion to the employee|
-|EmployeeByOrganization&Department|organization|Organization|transotion to the Organization|
-|EmployeeByOrganization&Department|department|Department|transotion to the department that employees are belongs to|
-|EmployeeByOrganization&Department&Role|add-employee|EmployeeByOrganization&Department&Role|transotion to the same state|
-|EmployeeByOrganization&Department&Role|role|Role|transotion to the role|
-|EmployeeByOrganization&Department&Role|item|Employee|transotion to the employee|
-|EmployeeByOrganization&Department&Role|up|EmployeeCollection|transotion to the employee collection|
-|EmployeeByOrganization&Department&Role|organization|Organization|transotion to the organization|
-|EmployeeByOrganization&Department&Role|department|Department|transotion to the department|
 ---
 
 
