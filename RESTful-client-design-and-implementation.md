@@ -55,6 +55,19 @@ You must provide a description of the application. You must clarify which are th
 
 </details>
 
+This human resource management system targets to improve the productivity of the human resource departments in companies.
+The main goal of this system is to provide an efficient way to filter, edit, delete and add employees, organizations, departments and roles. 
+A company can have multiple organizations, departments, roles, and thousands of employees under those organizations. It is hard to manage all the resources manually and it is crucial to handle data efficiently and accurately. This system manages all the details related to these resources.
+
+This system is capable to add any number of organizations, departments, and roles. It allows adding employees' details to the system based on their organization, department, and role.
+each employee can add their leave plans (one leave at a time). This allows the system to track employee leaves.
+
+This HR system helps to save time by automatically calculating employee payroll data. It uses employee leave plan history and salary details for the calculations.
+
+This system will provide streamlined processes that increase the productivity and work management of the company.
+
+We are using RESTful API to manage employee data, organization data, department data, role data, leave data, and payroll-related data. 
+All the resources have REST endpoints for GET, POST(add), DELETE, and PUT(edit) functionalities.
 ---
 
 ### Functional requirements
