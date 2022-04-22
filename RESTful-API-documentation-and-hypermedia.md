@@ -66,7 +66,7 @@ Include a state diagram of your application, in which each resource is a state. 
 
 Note - We decided to keep different colors for different models to reduce the complexity.
 
-![Figure 1](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/dl4.jpg)
+![Figure 1](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/dl.jpg)
 
 
 
