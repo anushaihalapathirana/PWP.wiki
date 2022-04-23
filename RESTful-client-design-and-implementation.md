@@ -247,7 +247,10 @@ You must provide a description of the service. You must clarify which are the go
 :pencil2: *Write your description here*
 
 This service use to calculate all the employee's salary based on their basic salary details and leaves. 
-It will generate excel file and admin can download it from client.
+It will generate csv file and admin can download it from client.
+
+Payroll calculations are based on employee basic salary and number of leaves he took in the month. 
+Assumption here is only one leave is allowed for a month (with payment). All the other leaves will be no pay leaves.
 
 When user clicks the payroll tab in side menu REST API call will send to HRCore microservice.
  From HRCore microservice, another REST API call will send to Payroll microservice with required employee data. 
