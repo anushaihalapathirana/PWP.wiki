@@ -267,6 +267,8 @@ When user clicks the payroll tab in side menu REST API call will send to HRCore 
 <bloquote>
 Provide a diagram that shows how the service communicates with other parts in the ecosystem.
 
+![Figure 12](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/auxilary.jpg)
+
 </bloquote>
 
 </details>
