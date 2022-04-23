@@ -166,7 +166,7 @@ Note- Role and department screens are similar to organization screens. Use the s
 
 ![Figure 9](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/add_org1.png)
 
-![Figure 9](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/add_org1.png)
+![Figure 11](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/payroll.png)
 ---
 
 ### Screen workflow
