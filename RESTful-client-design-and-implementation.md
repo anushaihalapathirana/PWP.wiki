@@ -104,7 +104,7 @@ The below table specifies the API resource/s that cover the functionality
 
 
 |Usecase|  Resource name | Resource url | Supported Methods  |
-|:-------------------: |:-------------------: |:------------:|:--------------------:|:--------------------:|
+|:-------------------: |:-------------------: |:------------:|:--------------------:|
 |Create role |RoleCollection | /api/roles/   |POST|
 |Modify/delete role |RoleItem | /api/roles/{roleCode}/   |PUT, DELETE|
 |Retrieve all role |RoleCollection| /api/roles/   | GET |
