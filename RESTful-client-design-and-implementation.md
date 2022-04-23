@@ -71,6 +71,8 @@ All the resources have REST endpoints for GET, POST(add), DELETE, and PUT(edit) 
 
 Application provides facility for employees to access their data, apply leaves and modify selected fields.
 
+Client features only support for Admin's now.
+
 ---
 
 ### Functional requirements
