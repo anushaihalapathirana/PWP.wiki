@@ -150,6 +150,8 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 :pencil2: *Add your diagrams here*
 
+Note- Role and department screens are similar to organization screens. Use the same UI design
+
 ![Figure 2](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/home1.png)
 
 ![Figure 4](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/emp1.png)
