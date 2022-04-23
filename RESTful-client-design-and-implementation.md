@@ -89,6 +89,10 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 </details>
 
+![Figure 1](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/usecase.jpg)
+
+
+
 ---
 
 
