@@ -100,6 +100,35 @@ Provide a use case diagram of your application. For each case, specify which is 
 ![Figure 1](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/usecase.jpg)
 
 
+The below table specifies the API resource/s that cover the functionality
+
+
+|Usecase|  Resource name | Resource url | Supported Methods  |
+|:-------------------: |:-------------------: |:------------:|:--------------------:|:--------------------:|
+|Create role |RoleCollection | /api/roles/   |POST|
+|Modify/delete role |RoleItem | /api/roles/{roleCode}/   |PUT, DELETE|
+|Retrieve all role |RoleCollection| /api/roles/   | GET |
+|View specific role |RoleItem | /api/roles/{roleCode}/   |GET|
+|Create Organization |OrganizationCollection | /api/organizations/   |POST|
+|Modify/delete Organization |OrganizationItem | /api/organizations/{organization_id}/   |PUT, DELETE|
+|Retrieve all Organization |OrganizationCollection| /api/organizations/   | GET |
+|View specific Organization |OrganizationItem | /api/organizations/{organization_id}/   |GET|
+|Create Department |DepartmentCollection | /api/departments/   |POST|
+|Modify/delete Department |DepartmentItem | /api/departments/{department_id}/   |PUT, DELETE|
+|Retrieve all Department |DepartmentCollection| /api/departments/   | GET |
+|View specific Department |DepartmentItem | /api/departments/{department_id}/   |GET|
+|Create Employee |EmployeeCollection | api/organizations/{organization_id}/departments/{department_id}/roles/{roleCode}/employees/  |POST|
+|Modify Employee|EmployeeItem | api/employees/{employee_id}/  |PUT|
+|Retrieve all Employee|EmployeeByRlationCollection | api/organizations/{organization_id}/departments/{department_id}/roles/{roleCode}/employees/ |GET|
+|View specific employee data |EmployeeItem| api/employees/{employee_id}/   | GET |
+|Delete employee |EmployeeItem| api/employees/{employee_id}/   | DELETE |
+|Apply a leave |LeavePlanByEmployeellection | api/employees/{employee_id}/leaveplans/  |POST|
+|Modify/delete leave |LeavePlanItem | api/employees/{employee_id}/leaveplans/{leaveplan_id}  |PUT, DELETE|
+|Retrieve all leaves |LeavePlanByEmployeellection|  api/employees/{employee_id}/leaveplans/  | GET |
+|View specific leave |LeavePlanItem | api/employees/{employee_id}/leaveplans/{leaveplan_id} |GET|
+
+
+
 ---
 
 
