@@ -150,6 +150,11 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 :pencil2: *Add your diagrams here*
 
+![Figure 2](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/edit_emp.png)
+
+![Figure 3](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/edit_emp.png)
+
+![Figure 3](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/edit_emp.png)
 ---
 
 ### Screen workflow
