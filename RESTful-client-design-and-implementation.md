@@ -185,7 +185,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Add your diagrams here*
 
-screenworkflow
+![Figure 10](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/screenworkflow.jpg)
+
 ## Client implementation
 
 <details>
