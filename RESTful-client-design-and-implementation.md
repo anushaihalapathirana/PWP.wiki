@@ -246,6 +246,15 @@ You must provide a description of the service. You must clarify which are the go
 
 :pencil2: *Write your description here*
 
+This service use to calculate all the employee's salary based on their basic salary details and leaves. 
+It will generate excel file and admin can download it from client.
+
+When user clicks the payroll tab in side menu REST API call will send to HRCore microservice.
+ From HRCore microservice, another REST API call will send to Payroll microservice with required employee data. 
+ Payroll microservice do all the payroll related calculations for all the employees in the database and it will generate the excell file data.
+ These data will send back to HRCore microservice and available for the download functionality.
+ 
+
 ---
 
 ### Functional requirements
