@@ -202,7 +202,7 @@ The below table contains the custom link relations defined in our API namespace 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||Sameera Panditha Wickramasekara|| 
-||Anusha Ihalapathirana|| 
+|hyper parameter implementation mainly + documentation |Sameera Panditha Wickramasekara|| 
+|swagger + hyper parameter implementation|Anusha Ihalapathirana|| 
 |||| 
 |||| 
