@@ -632,8 +632,8 @@ Admin key or an Employee Key. The client will only be able to access the protect
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||Sameera Wickramasekara|| 
-||Anusha Ihalapathriana|| 
+|Implementation|Sameera Wickramasekara|| 
+|Implementation|Anusha Ihalapathriana|| 
 |||| 
 |||| 
 
