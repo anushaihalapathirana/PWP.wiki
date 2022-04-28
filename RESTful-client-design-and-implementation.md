@@ -128,6 +128,11 @@ The below table specifies the API resource/s that cover the functionality
 |View specific leave |LeavePlanItem | api/employees/{employee_id}/leaveplans/{leaveplan_id} |GET|
 
 
+##Note
+
+To achieve a user-friendly and functional client UI, the client performs URL building for searching the employee
+by Organization, Department and Role. The URLs are retrieved as templated controls by the client, and the values that are applicable 
+for those templated values are inserted by the client.
 
 ---
 
