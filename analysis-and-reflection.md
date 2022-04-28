@@ -131,9 +131,13 @@ Discuss in this section the things that you would have done differently if you s
 :pencil2: *Write here your text*
 
 In Mason API format the client is fully dependent on the controls provided by the API. Hence to provide a meaningful and user-friendly
-interaction to the user in the final client the API needs to be designed to support the workflow. In this project we initially did not consider the
-final client workflows. This resulted in a database structure that connects every resource through the employee. ALthough this is not wrong for modelling
-the simple HR system we had in mind, it lead to an issue when developing the UI client. We had to give some knowledge about the API to the client to overcome this issue. We would have changed the DB structure if this was done again
+interaction to the user in the final client the API needs to be designed to support the workflow. 
+
+In this project we initially did not consider the final client workflows. This resulted in a database structure that connects every resource through the employee. 
+
+Although this is not wrong for modelling the simple HR system we had in mind, it lead to an issue when developing the UI client. We had to give some knowledge about the API to the client to overcome this issue. We would have changed the DB structure if this was done again.
+
+Other than that, we have learned and had hands on experience on new technologies like, swagger documentation, MASON format, flask, SQLAlchemy etc. Over all it was a good learning experience.
 
 
 ## Comments about the project
