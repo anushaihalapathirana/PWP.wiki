@@ -73,34 +73,9 @@ Application provides facility for employees to access their data, apply leaves a
 
 Client features only support for Admin's now.
 
----
-
-### Functional requirements
-
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-<bloquote>
-Provide a use case diagram of your application. For each case, specify which is the API resource/s that cover the given functionality
-
-</bloquote>
-
-</details>
 
 
-
-
----
-
-
-:pencil2: *Write here your text*
-
-![Figure 1](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/usecase.jpg)
-
-
-The below table specifies the API resource/s that cover the functionality in client
+The below table specifies the API resource/s that cover in the client
 
 
 |Usecase|  Resource name | Resource url | Supported Methods  |
@@ -127,7 +102,35 @@ The below table specifies the API resource/s that cover the functionality in cli
 |View specific leave |LeavePlanItem | api/employees/{employee_id}/leaveplans/{leaveplan_id} |GET|
 
 
-##Note
+
+
+---
+
+### Functional requirements
+
+<details>
+<summary>
+:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
+</summary>
+
+<bloquote>
+Provide a use case diagram of your application. For each case, specify which is the API resource/s that cover the given functionality
+
+</bloquote>
+
+</details>
+
+
+
+
+---
+
+
+:pencil2: *Write here your text*
+
+![Figure 1](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/usecase.jpg)
+
+## Note
 
 To achieve a user-friendly and functional client UI, the client performs URL building for searching the employee
 by Organization, Department and Role. The URLs are retrieved as templated controls by the client, and the values that are applicable 
