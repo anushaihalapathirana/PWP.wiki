@@ -12,7 +12,8 @@ List here all what can be consired as extra work.
 </details>
 
 <bloquote>
-1. Implemented 15 resources and cover api testing, code coverage, swagger documentation, and resource relations for all 15 resources
+1. Implemented 15 resources and cover api testing, code coverage, swagger documentation, and resource relations for all 15 resources.
+
 2. Implemented client functionality for 14 resources except leave plan item resource.
 </bloquote>
 
