@@ -288,6 +288,13 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ![Figure 12](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/auxilary.jpg)
 
+|**Request** | **Method**|**Response**|**Response Data**|
+|:------: |:----------:|:----------------:|:----------------:|
+|generate payroll data|GET| payroll csv | csv content|
+|payroll request|POST| payroll data| generated payroll data|
+
+
+
 ---
 
 
