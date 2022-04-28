@@ -79,8 +79,21 @@ Explain how you would improve your RESTful API and your client application. Try 
 :pencil2: *Write here your text*
 
 
+Explain how you would improve your RESTful API and your client application. Try to develop the ideas, and explain why each improvement is needed
 
-## Lessons learnt
+Improvement to Restful API 
+1. Currently users are only able to add one leave plan at a time. We are planing to improve the system by allowing user to add multiple leaves at once. So that user can select date range from the system.
+2. Add employee performance to the system where it will use to change the basic salary of the employee
+3. Add a scheduling system. It will use to calculate payroll.
+
+Improvement to client
+1. Currently leave plan edit and delete functionality is not implemented in the client. since edit and delete leave plan is an important feature, in the future, we are planing to add that feature to the client.
+2. will provide UI to view employee payroll data (visible only to admin)
+3. Currently client-only support for admin. In the future, we are planning to introduce login functionality. That will enable the system to the employees
+4. planning to introduce pagination to the view tables.
+
+
+## Lessons learned
 
 ---
 <details>
