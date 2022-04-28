@@ -174,13 +174,15 @@ Comment where you encountered the main difficulties while doing your project wor
 :pencil2: *Write here your text*
 
 Difficulties
-The system got too big for the course since there were a lot of resources above the required limit. However, we decided to develop the inial planned features to have a meaningful system.
-Modeling the existing API resources in MASON was complicated because it was a new concept and we had not thought about this requirement when initially developing the resources.
+
+1. The system got too big for the course since there were a lot of resources above the required limit. However, we decided to develop the inial planned features to have a meaningful system.
+2. Modeling the existing API resources in MASON was complicated because it was a new concept and we had not thought about this requirement when initially developing the resources.
 
 Easier tasks
-Sensorhub GitHub project was a good example during the development of REST Api
-Defining endpoints in flask is easy
-Client implementation was easier because we have used ReactJS in past projects
+
+1. Sensorhub GitHub project was a good example during the development of REST Api
+2. Defining endpoints in flask is easy
+3. Database and Client implementation was easier because we have used SQL and ReactJS in past projects
 
 
 
