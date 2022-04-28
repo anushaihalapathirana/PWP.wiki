@@ -100,7 +100,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 ![Figure 1](https://github.com/anushaihalapathirana/PWP/blob/master/uploads/usecase.jpg)
 
 
-The below table specifies the API resource/s that cover the functionality
+The below table specifies the API resource/s that cover the functionality in client
 
 
 |Usecase|  Resource name | Resource url | Supported Methods  |
@@ -123,7 +123,6 @@ The below table specifies the API resource/s that cover the functionality
 |View specific employee data |EmployeeItem| api/employees/{employee_id}/   | GET |
 |Delete employee |EmployeeItem| api/employees/{employee_id}/   | DELETE |
 |Apply a leave |LeavePlanByEmployeellection | api/employees/{employee_id}/leaveplans/  |POST|
-|Modify/delete leave |LeavePlanItem | api/employees/{employee_id}/leaveplans/{leaveplan_id}  |PUT, DELETE|
 |Retrieve all leaves |LeavePlanByEmployeellection|  api/employees/{employee_id}/leaveplans/  | GET |
 |View specific leave |LeavePlanItem | api/employees/{employee_id}/leaveplans/{leaveplan_id} |GET|
 
